@@ -1,6 +1,7 @@
-# Name,   Type, SubType, Offset,   Size,     Flags
-nvs,      data, nvs,     0x9000,   0x6000,
-phy_init, data, phy,     0xf000,   0x1000,
-factory,  app,  factory, 0x10000,  0x300000,
-feishu_cache, data, nvs,  0x310000,  0x10000,
-feishu_img, data, spiffs,  0x320000,  0x100000,
+# Name,       Type, SubType, Offset,   Size,     Flags
+nvs,          data, nvs,     0x9000,   0x6000,
+phy_init,     data, phy,     0xf000,   0x1000,
+factory,      app,  factory, 0x10000,  0x280000,
+feishu_cache, data, nvs,     0x290000, 0x10000,
+feishu_img,   data, spiffs,  0x2a0000, 0x100000,
+recovery,     app,  test,    0x700000, 0x100000,

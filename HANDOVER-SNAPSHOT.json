@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-15",
+  "purpose": "Unreleased source handover snapshot",
+  "source_branch": "standalone-main",
+  "base_commit": "9556a461c3cf07bb4dc7bd95050b4df3c3c12f75",
+  "included_changes": [
+    "CMakeLists.txt",
+    "bootloader_components/recovery_boot_hook/CMakeLists.txt",
+    "bootloader_components/recovery_boot_hook/recovery_boot_hook.c",
+    "docs/CHANGELOG.md",
+    "docs/CHANGELOG.zh_CN.md",
+    "docs/INDEX.md",
+    "docs/development/README.md",
+    "docs/development/README.zh_CN.md",
+    "docs/development/ble-recovery.md",
+    "docs/development/ble-recovery.zh_CN.md",
+    "partitions.csv",
+    "recovery/CMakeLists.txt",
+    "recovery/bootloader_components/recovery_boot_hook/CMakeLists.txt",
+    "recovery/bootloader_components/recovery_boot_hook/recovery_boot_hook.c",
+    "recovery/dependencies.lock",
+    "recovery/main/CMakeLists.txt",
+    "recovery/main/recovery_main.c",
+    "recovery/partitions.csv",
+    "recovery/sdkconfig.defaults",
+    "sdkconfig.defaults",
+    "tools/build_ble_installer_bundle.py",
+    "tools/build_recovery_bundle.py"
+  ],
+  "verification": "Remote SHA checked; not a functional or release acceptance."
+}

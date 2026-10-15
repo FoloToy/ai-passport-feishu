@@ -6,6 +6,7 @@
 
 ## Unreleased
 
+- 新增常驻 BLE Recovery：固定使用 Flash 最后 1 MB，通过 GPIO 0 长按从 bootloader 直接进入且不依赖当前分区表；小程序可在手机端转换现有 `0x0` 合并固件并保留资源分区；同时新增首次有线迁移整包构建工具。
 - 新增发布后收尾流程：`issue-suggestions` skill 用于把用户反馈作为 issue 提交到上游项目；`experience-pr` skill 用于把可复用的开发经验作为文档 PR 提交；新增 `docs/experiences/` 目录保存单条经验文件；并配套 `after-release`、`file-issues` 与经验索引文档。
 - 修复飞书 device-code 轮询使用错误 token 地址的问题；未扫码时继续等待，临时网络错误自动重试，二维码过期后自动刷新。
 - 将 LVGL 的有限 CJK 子集替换为驻留 Flash 的 1-bit Source Han Sans 设备字库，覆盖 U+4E00-U+9FFF 和中文标点，解决首启引导及飞书动态消息里的缺字方块。
