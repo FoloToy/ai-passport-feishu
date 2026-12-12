@@ -1,6 +1,6 @@
 // components/bsp/include/bsp_battery.h
 // CellWise CW2017 电量计:I2C 0x63,与 ES8311 共用总线。
-// 芯片自带 Li-Poly profile,直接给 SOC%,无需外部分压电阻与查表。
+// Loads and verifies the CW2017 battery profile on init.
 #pragma once
 
 #include "esp_err.h"
@@ -14,3 +14,6 @@ int bsp_battery_soc(void);
 
 // 电池电压 mV;读失败返回 -1。
 int bsp_battery_mv(void);
+
+esp_err_t bsp_battery_sleep(void);
+esp_err_t bsp_battery_wake(void);
